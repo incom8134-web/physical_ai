@@ -30,6 +30,62 @@ export type UpdateEntry = {
 
 export const updates: UpdateEntry[] = [
   {
+    slug: 'haebot-robot-hand-2026-12-02',
+    date: '2026-12-02',
+    tag: '연구개발',
+    tagEn: 'R&D',
+    title: '피지컬 AI 해봇과 로봇 손, 현장형 연구개발 계속됩니다',
+    titleEn: 'Physical AI HAEBOT and the Robot Hand — Field-Driven R&D Continues',
+    body: [
+      "지니에듀테크(주)가 피지컬 AI 로봇 해봇(HAEBOT)에 이어 새로운 아이템인 '로봇 손(Robot Hand)'과 손 연동 피지컬 AI 교육 과정을 함께 개발하고 있습니다.",
+      '현재 현장에서는 전완부 서보 배치와 5지 관절을 3D CAD로 설계한 Prototype C 모델을 제작하고 있습니다.',
+      '전체 길이 450mm, 전완부와 손 사이를 부드럽게 잇는 손목 커프 구조로, 다섯 손가락을 각각 독립적으로 구동하는 서보를 전완부에 배치했습니다.',
+      '제어 소프트웨어도 함께 완성되고 있습니다. 카메라가 사람의 손동작을 실시간으로 추적해 좌우 손과 각 손가락을 50Hz로 제어하는 라이브 제어판을 구현했고, 왼손·오른손의 관절 값과 구동 상태를 화면에서 바로 확인하고 조정할 수 있습니다.',
+      '하드웨어 설계, 제어 소프트웨어, 그리고 이를 직접 다루는 피지컬 AI 교육 커리큘럼까지 — 지니에듀테크는 설계와 제작, 교육을 하나의 흐름으로 묶어 연구개발을 계속합니다.',
+      '문의: 010-4588-2794 (이성웅 대표) / https://www.haebotai.com',
+    ],
+    bodyEn: [
+      'Jini EduTech is developing a new item — the Robot Hand — together with a hand-linked Physical AI training course, following the Physical AI robot HAEBOT.',
+      'In the workshop we are building Prototype C, designed in 3D CAD with the forearm servo layout and five-finger joints.',
+      'It is 450 mm long overall, with a smooth wrist cuff between the forearm and the hand and a servo for each of the five fingers, so every finger moves on its own.',
+      "The control software is coming together alongside it. A live control panel tracks a person's hand with a camera and drives the left and right hands and each finger at 50 Hz, so the joint values and running state of both hands can be checked and adjusted on screen.",
+      "Hardware design, control software and a Physical AI curriculum that puts the two directly in students' hands — Jini EduTech keeps this research and development going as one line from design and fabrication to training.",
+      'Inquiries: +82 10-4588-2794 (CEO Seongung Lee) / https://www.haebotai.com',
+    ],
+    images: [
+      {
+        src: '/images/updates/robot-hand-20261202-01.jpg',
+        alt: 'HAEBOT 로봇 손 Prototype C 3면도 — 손등·손바닥·측면에서 본 450mm 전체 구조와 전완부와 손을 잇는 노란 손목 커프',
+        altEn:
+          'Three-view drawing of the HAEBOT Robot Hand Prototype C — the 450 mm structure seen from the back of the hand, the palm side and the side, with a yellow wrist cuff joining the forearm and the hand',
+        caption:
+          'Prototype C 3면도 — 전체 길이 450mm. 전완부와 손 사이를 부드럽게 잇는 손목 커프(노란색)를 넣어 손목 움직임을 자연스럽게 만들었습니다.',
+        captionEn:
+          'Prototype C, three views — 450 mm overall. A smooth wrist cuff (yellow) between the forearm and the hand keeps the wrist movement natural.',
+      },
+      {
+        src: '/images/updates/robot-hand-20261202-02.jpg',
+        alt: '3D CAD로 설계한 로봇 손 어셈블리 — 다섯 손가락 관절과 전완부 서보 배치를 한 화면에서 확인하는 설계 화면',
+        altEn:
+          'The robot hand assembly designed in 3D CAD — a design session showing the five finger joints and the forearm servo layout in one view',
+        caption:
+          '3D CAD 설계 화면 — 다섯 손가락 관절과 전완부 서보 배치를 하나의 어셈블리로 모델링하고, 조립 간섭과 구동 범위를 미리 검토합니다.',
+        captionEn:
+          'The 3D CAD session — the five finger joints and the forearm servo layout are modelled as one assembly, so fit and range of motion can be checked before anything is printed.',
+      },
+      {
+        src: '/images/updates/robot-hand-20261202-03.jpg',
+        alt: 'Robot Hand 라이브 제어판 — 카메라로 추적한 손동작을 좌우 손 각 손가락에 50Hz로 반영하고 관절 값과 전류·온도를 실시간 표시',
+        altEn:
+          'The Robot Hand live control panel — hand movements tracked by camera are applied to each finger of both hands at 50 Hz, with joint values, current and temperature shown in real time',
+        caption:
+          '라이브 제어판 — 카메라가 사람의 손동작을 따라가면 왼손·오른손의 다섯 손가락이 50Hz로 함께 움직입니다. 관절 값과 전류·온도도 실시간으로 확인합니다.',
+        captionEn:
+          'The live control panel — as the camera follows a hand, the five fingers of the left and right hands move with it at 50 Hz, with joint values, current and temperature shown in real time.',
+      },
+    ],
+  },
+  {
     slug: 'dx-spark-2040-physical-ai-2026-11-27',
     date: '2026-11-27',
     tag: '교육·모집',
