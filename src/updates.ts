@@ -30,6 +30,58 @@ export type UpdateEntry = {
 
 export const updates: UpdateEntry[] = [
   {
+    slug: 'haebot-build-workshop-2026-12-08',
+    date: '2026-12-08',
+    tag: '제작 현장',
+    tagEn: 'Workshop',
+    title: '3D 프린팅부터 배선 조립까지, 해봇(HAEBOT) 제작 현장',
+    titleEn: 'From 3D Printing to Wiring — Inside the HAEBOT Build',
+    body: [
+      '대형 3D 프린터로 로봇 바디를 직접 출력하고, 메카넘 휠과 배선을 하나하나 손으로 맞춰 가며 해봇(HAEBOT)을 조립하고 있습니다.',
+      '완제품을 사 오는 대신 설계부터 출력·가공·배선·테스트까지 연구실에서 직접 부딪힙니다. 출력된 하우징을 다듬고 구동부와 배선을 연결한 뒤, 현장에 바로 쓸 수 있는 상태까지 확인합니다.',
+      '이렇게 만든 피지컬 AI 로봇이 교육과 산업 현장에서 바로 움직일 수 있도록, 지니에듀테크는 제작과 검증을 한 흐름으로 이어갑니다.',
+      '문의: 010-4588-2794 (이성웅 대표) / https://www.haebotai.com',
+    ],
+    bodyEn: [
+      'The robot body comes off our own large-format 3D printer, and the mecanum wheels and wiring are fitted by hand, one connection at a time, as we assemble HAEBOT.',
+      'Instead of buying a finished product, we carry the whole line in the lab: design, printing, machining, wiring and testing. Printed housings are finished, drives and harnesses are connected, and each unit is checked to the point where it can go straight into the field.',
+      'So that the Physical AI robots built this way can move as soon as they reach training and industrial sites, Jini EduTech keeps fabrication and verification in one flow.',
+      'Inquiries: +82 10-4588-2794 (CEO Seongung Lee) / https://www.haebotai.com',
+    ],
+    images: [
+      {
+        src: '/images/updates/haebot-build-20261208-1.jpg',
+        alt: '대형 3D 프린터 안에서 출력을 마친 해봇 몸체 하우징 — 회색 몸체가 베드 위에 놓여 있는 모습',
+        altEn:
+          'The printed HAEBOT body housing sitting on the bed of the large-format 3D printer',
+        caption:
+          '대형 3D 프린터로 뽑아낸 해봇 몸체 — 출력이 끝난 하우징을 베드에서 꺼내 다듬고, 다음 공정으로 넘깁니다.',
+        captionEn:
+          'A HAEBOT body straight off the printer — the finished housing is taken off the bed, cleaned up and passed to the next step.',
+      },
+      {
+        src: '/images/updates/haebot-build-20261208-2.jpg',
+        alt: '연구실 책상 위에서 메카넘 휠과 배선을 맞추는 해봇 섀시 조립 현장 — 열린 섀시 내부의 배터리와 구동부, 옆에 놓인 휠 세트',
+        altEn:
+          'The HAEBOT chassis on a workbench with mecanum wheels and wiring being fitted — battery and drives inside the open chassis, wheel sets beside it',
+        caption:
+          '메카넘 휠과 배선 조립 — 섀시를 열고 배터리·구동부·배선을 하나씩 연결하며 손으로 맞춥니다.',
+        captionEn:
+          'Wheels and wiring — the chassis is opened and the battery, drives and harnesses are connected and aligned by hand, one at a time.',
+      },
+      {
+        src: '/images/updates/haebot-build-20261208-3.jpg',
+        alt: '부산 바다 위로 붉게 내려앉는 노을 — 수평선 위로 지는 해와 도시 스카이라인',
+        altEn:
+          'A red sunset over the sea in Busan — the setting sun and the city skyline on the horizon',
+        caption:
+          '작업을 마친 저녁, 부산 바다 위로 붉게 내려앉은 노을.',
+        captionEn:
+          'After the work is done, the sunset settling red over the sea in Busan.',
+      },
+    ],
+  },
+  {
     slug: 'haebot-robot-hand-2026-12-02',
     date: '2026-12-02',
     tag: '연구개발',
