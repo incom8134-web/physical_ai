@@ -30,6 +30,48 @@ export type UpdateEntry = {
 
 export const updates: UpdateEntry[] = [
   {
+    slug: 'hrd-expo-b13-2026-12-15',
+    date: '2026-12-12',
+    tag: '행사',
+    tagEn: 'Event',
+    title: '2026 HRD 미래산업 인재혁신 박람회 B13 부스, 해봇과 함께합니다',
+    titleEn: '2026 HRD Future Industry Talent Innovation Expo — Meet HAEBOT at Booth B13',
+    body: [
+      '12월 15일 화요일, 부산 벡스코 제2전시장(4A~4C홀)에서 열리는 『2026 HRD 미래산업 인재혁신 박람회』에 지니에듀테크(주)의 피지컬 AI 양팔 이동 로봇 해봇(HAEBOT)이 참여합니다.',
+      '지니에듀테크 부스는 B13입니다. 운영 시간은 10:00~17:00이며, 현장에서는 양팔 이동 로봇 해봇과 함께 휴머노이드 유지보수를 다룬 『해봇 1권』, 디지털트윈 기반 로봇 데이터 생성부터 하드웨어 실전 제어까지 담은 『해봇 2권』 교육·실습 가이드를 직접 만나보실 수 있습니다.',
+      '대학과 산업 현장에 바로 적용할 수 있는 피지컬 AI 교육과 로봇 실증, 도입이 궁금하셨다면 화요일 B13 부스로 편하게 들러 주세요.',
+      '문의: 010-4588-2794 (이성웅 대표) / https://www.haebotai.com',
+    ],
+    bodyEn: [
+      'HAEBOT, the Physical AI dual-arm mobile robot from Jini EduTech, takes part in the 2026 HRD Future Industry Talent Innovation Expo on Tuesday, December 15, at BEXCO Exhibition Hall 2 (Halls 4A–4C) in Busan.',
+      'Our booth is B13, open from 10:00 to 17:00. On site you can meet HAEBOT itself along with two training and practice guides: Volume 1 on humanoid maintenance, and Volume 2, which runs from generating robot data in a digital twin to hands-on hardware control.',
+      'If you want to know how Physical AI training, robot validation and adoption can be applied directly at universities and industrial sites, come by Booth B13 on Tuesday.',
+      'Inquiries: +82 10-4588-2794 (CEO Seongung Lee) / https://www.haebotai.com',
+    ],
+    images: [
+      {
+        src: '/images/updates/hrd-expo-20261215-1.jpg',
+        alt: '2026 HRD 미래산업 인재혁신 박람회 행사배치도 — B13 지니에듀테크 부스가 표시된 전시장 도면',
+        altEn:
+          'Floor plan of the 2026 HRD Future Industry Talent Innovation Expo with the Jini EduTech booth B13 marked',
+        caption:
+          '2026 HRD 미래산업 인재혁신 박람회 행사배치도 — 오른쪽 B13이 지니에듀테크 부스입니다. (12월 15일, 부산 벡스코 제2전시장 4A~4C홀)',
+        captionEn:
+          'Floor plan of the expo — Booth B13 on the right is Jini EduTech. (December 15, BEXCO Exhibition Hall 2, Halls 4A–4C, Busan)',
+      },
+      {
+        src: '/images/updates/hrd-expo-20261215-2.jpg',
+        alt: '해봇 2권 표지 — 피지컬 AI 기반 디지털트윈활용 실습, ROS 2·Isaac Sim·Gazebo 기반 양팔 이동 로봇 교육·실습 가이드',
+        altEn:
+          'Cover of HAEBOT Volume 2 — a Physical AI digital-twin practice guide for the dual-arm mobile robot, built on ROS 2, Isaac Sim and Gazebo',
+        caption:
+          '『해봇 2권』 — 디지털트윈 기반 로봇 데이터 생성부터 하드웨어 실전 제어까지 담은 양팔 이동 로봇 교육·실습 가이드.',
+        captionEn:
+          'HAEBOT Volume 2 — the dual-arm mobile robot training guide, from generating robot data in a digital twin to hands-on hardware control.',
+      },
+    ],
+  },
+  {
     slug: 'haebot-build-workshop-2026-12-08',
     date: '2026-12-08',
     tag: '제작 현장',
