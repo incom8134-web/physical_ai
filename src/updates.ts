@@ -30,6 +30,58 @@ export type UpdateEntry = {
 
 export const updates: UpdateEntry[] = [
   {
+    slug: 'dx-spark-2040-physical-ai-education-2026-12-18',
+    date: '2026-12-18',
+    tag: '교육',
+    tagEn: 'Training',
+    title: '로봇 부품·교재·SW 직접 제작부터 DX-SPARK 2040 피지컬 AI 교육까지',
+    titleEn: 'From In-House Robot Parts, Textbooks & SW to DX-SPARK 2040 Physical AI Training',
+    body: [
+      '지니에듀테크는 해봇(HAEBOT)의 로봇 부품부터 소프트웨어, 『해봇 - 처음부터 작동까지』·『해봇 2권 - 피지컬 AI 기반 디지털트윈활용 실습』 교재까지 직접 설계·제작하며 현장에 맞는 실증과 교육을 준비하고 있습니다.',
+      '2026년 12월 19일(토)부터 27일(일)까지(총 4일·20시간)는 부산과학기술대학교 교육장에서 부산과학기술대학교 ANCHOR 사업단과 함께 「DX-SPARK 2040 피지컬 AI 실무역량 강화 교육」을 진행합니다.',
+      '직접 만들고 가르쳐 본 경험 그대로, 현장에 바로 적용되는 피지컬 AI 교육과 로봇 도입을 끝까지 책임지겠습니다.',
+      '문의: 010-4588-2794 (이성웅 대표) / https://www.haebotai.com',
+    ],
+    bodyEn: [
+      'Jini EduTech designs and builds HAEBOT in-house — from robot parts and software to the textbooks 『HAEBOT: From First Build to Working Robot』 and 『HAEBOT Volume 2: Physical AI Digital Twin Practice』 — preparing field-ready validation and training.',
+      'From Saturday, December 19 to Sunday, December 27, 2026 (four days, 20 hours), we run the DX-SPARK 2040 Physical AI Hands-On Competency Training at the Busan Institute of Science and Technology (BIST) training center together with the BIST ANCHOR Project Group.',
+      'Built on the experience of making and teaching HAEBOT ourselves, we see Physical AI training and robot adoption right through to the point where it works in the field.',
+      'Inquiries: +82 10-4588-2794 (CEO Seongung Lee) / https://www.haebotai.com',
+    ],
+    images: [
+      {
+        src: '/images/updates/dx-spark-2040-20261218-1.jpg',
+        alt: 'DX-SPARK 2040 피지컬 AI 실무역량 강화 교육 현수막 — 2026. 12. 19.(토)~12. 27.(일), 총 4일·20시간, 부산과학기술대학교 교육장, BIST·ANCHOR 사업단·지니에듀테크(주) 로고',
+        altEn:
+          'Banner for the DX-SPARK 2040 Physical AI Hands-On Competency Training — December 19 to 27, 2026, four days and 20 hours, at the BIST training center, with BIST, the ANCHOR Project Group and Jini EduTech logos',
+        caption:
+          '「DX-SPARK 2040 피지컬 AI 실무역량 강화 교육」 현수막 — 12월 19일(토)부터 27일(일)까지 총 4일·20시간, 부산과학기술대학교 교육장에서 진행합니다.',
+        captionEn:
+          'Banner for the DX-SPARK 2040 Physical AI Hands-On Competency Training — four days and 20 hours, December 19 to 27, at the BIST training center.',
+      },
+      {
+        src: '/images/updates/dx-spark-2040-20261218-2.jpg',
+        alt: '『해봇 - 처음부터 작동까지』와 『해봇 2권 - 피지컬 AI 기반 디지털트윈활용 실습』 교재 — 책상 위에 놓인 스프링 제본 교재',
+        altEn:
+          'The HAEBOT Volume 1 and Volume 2 textbooks — spiral-bound copies laid out on a desk',
+        caption:
+          '직접 설계·제작한 『해봇 - 처음부터 작동까지』와 『해봇 2권 - 피지컬 AI 기반 디지털트윈활용 실습』 교재.',
+        captionEn:
+          'The in-house HAEBOT textbooks — Volume 1: From First Build to Working Robot, and Volume 2: Physical AI Digital Twin Practice.',
+      },
+      {
+        src: '/images/updates/dx-spark-2040-20261218-3.jpg',
+        alt: '3D 프린터가 출력 중인 해봇 로봇 부품 — 베드 위에 흰색 부품 여러 개가 프린트되는 모습',
+        altEn:
+          'A 3D printer producing HAEBOT robot parts — several white parts taking shape on the bed',
+        caption:
+          '3D 프린터로 직접 뽑는 해봇 로봇 부품 — 부품부터 교재, 소프트웨어까지 직접 설계·제작합니다.',
+        captionEn:
+          'HAEBOT robot parts printed in-house — parts, textbooks and software are all designed and built by us.',
+      },
+    ],
+  },
+  {
     slug: 'hrd-expo-b13-2026-12-15',
     date: '2026-12-12',
     tag: '행사',
@@ -94,8 +146,7 @@ export const updates: UpdateEntry[] = [
       {
         src: '/images/updates/haebot-build-20261208-1.jpg',
         alt: '대형 3D 프린터 안에서 출력을 마친 해봇 몸체 하우징 — 회색 몸체가 베드 위에 놓여 있는 모습',
-        altEn:
-          'The printed HAEBOT body housing sitting on the bed of the large-format 3D printer',
+        altEn: 'The printed HAEBOT body housing sitting on the bed of the large-format 3D printer',
         caption:
           '대형 3D 프린터로 뽑아낸 해봇 몸체 — 출력이 끝난 하우징을 베드에서 꺼내 다듬고, 다음 공정으로 넘깁니다.',
         captionEn:
@@ -116,10 +167,8 @@ export const updates: UpdateEntry[] = [
         alt: '부산 바다 위로 붉게 내려앉는 노을 — 수평선 위로 지는 해와 도시 스카이라인',
         altEn:
           'A red sunset over the sea in Busan — the setting sun and the city skyline on the horizon',
-        caption:
-          '작업을 마친 저녁, 부산 바다 위로 붉게 내려앉은 노을.',
-        captionEn:
-          'After the work is done, the sunset settling red over the sea in Busan.',
+        caption: '작업을 마친 저녁, 부산 바다 위로 붉게 내려앉은 노을.',
+        captionEn: 'After the work is done, the sunset settling red over the sea in Busan.',
       },
     ],
   },
