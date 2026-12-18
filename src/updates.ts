@@ -64,8 +64,7 @@ export const updates: UpdateEntry[] = [
         alt: '『해봇 - 처음부터 작동까지』와 『해봇 2권 - 피지컬 AI 기반 디지털트윈활용 실습』 교재 — 책상 위에 놓인 스프링 제본 교재',
         altEn:
           'The HAEBOT Volume 1 and Volume 2 textbooks — spiral-bound copies laid out on a desk',
-        caption:
-          '직접 설계·제작한 『해봇 - 처음부터 작동까지』와 『해봇 2권 - 피지컬 AI 기반 디지털트윈활용 실습』 교재.',
+        caption: '직접 설계·제작한 『해봇 - 처음부터 작동까지』와 『해봇 2권 - 피지컬 AI 기반 디지털트윈활용 실습』 교재.',
         captionEn:
           'The in-house HAEBOT textbooks — Volume 1: From First Build to Working Robot, and Volume 2: Physical AI Digital Twin Practice.',
       },
@@ -74,8 +73,7 @@ export const updates: UpdateEntry[] = [
         alt: '3D 프린터가 출력 중인 해봇 로봇 부품 — 베드 위에 흰색 부품 여러 개가 프린트되는 모습',
         altEn:
           'A 3D printer producing HAEBOT robot parts — several white parts taking shape on the bed',
-        caption:
-          '3D 프린터로 직접 뽑는 해봇 로봇 부품 — 부품부터 교재, 소프트웨어까지 직접 설계·제작합니다.',
+        caption: '3D 프린터로 직접 뽑는 해봇 로봇 부품 — 부품부터 교재, 소프트웨어까지 직접 설계·제작합니다.',
         captionEn:
           'HAEBOT robot parts printed in-house — parts, textbooks and software are all designed and built by us.',
       },
