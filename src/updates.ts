@@ -30,6 +30,64 @@ export type UpdateEntry = {
 
 export const updates: UpdateEntry[] = [
   {
+    slug: 'dx-spark-2040-weekend-training-2026-12-20',
+    date: '2026-12-20',
+    tag: '교육 현장',
+    tagEn: 'Classroom',
+    title: '주말에도 열공 중! DX-SPARK 2040 피지컬 AI 실무역량 강화교육 현장',
+    titleEn: 'Hard at Work on the Weekend — Inside the DX-SPARK 2040 Physical AI Hands-On Training',
+    body: [
+      '주말에도 열공 중입니다!',
+      '부산과학기술대학교 교육장에서 「DX-SPARK 2040 피지컬 AI 실무역량 강화교육」이 한창입니다.',
+      'ACT·Diffusion Policy·VLA 등 피지컬 AI의 대표적인 로봇 학습 모델 이론부터, 교실 안 실제 로봇 플랫폼을 옆에 두고 진행하는 실습까지 열기가 뜨겁습니다.',
+      '지니에듀테크(주)는 직접 만든 로봇·교재·소프트웨어로 현장에서 바로 쓰는 피지컬 AI 교육을 이어갑니다.',
+      '#피지컬AI #DXSPARK2040 #부산과학기술대학교 #지니에듀테크 #해봇 #로봇교육 #AI실무교육',
+      'MH정신 이성웅 010-4588-2794',
+      '아무것도하지않으면아무일도일어나지않는다',
+    ],
+    bodyEn: [
+      'Hard at work even on the weekend!',
+      'The DX-SPARK 2040 Physical AI Hands-On Competency Training is in full swing at the Busan Institute of Science and Technology (BIST) training center.',
+      'From the theory of leading Physical AI robot learning models — ACT, Diffusion Policy and VLA — to hands-on practice with real robot platforms right beside the classroom desks, the energy is high.',
+      'Jini EduTech continues to deliver field-ready Physical AI training with robots, textbooks and software we build ourselves.',
+      '#PhysicalAI #DXSPARK2040 #BIST #JiniEduTech #HAEBOT #RobotEducation #AIHandsOnTraining',
+      'MH Spirit, Lee Seong-ung +82 10-4588-2794',
+      'If you do nothing, nothing happens.',
+    ],
+    images: [
+      {
+        src: '/images/updates/dx-spark-2040-20261220-1.jpg',
+        alt: 'DX-SPARK 2040 피지컬 AI 실무역량 강화교육 현장 — 수강생들 책상 앞에 놓인 양팔 이동 로봇 해봇(HAEBOT)과 뒤쪽 벽면에 걸린 「DX-SPARK 2040 피지컬 AI 실무역량 강화교육」 현수막',
+        altEn:
+          'The DX-SPARK 2040 Physical AI Hands-On Competency Training in session — HAEBOT dual-arm mobile robots among the classroom desks with the training banner on the back wall',
+        caption:
+          '「DX-SPARK 2040 피지컬 AI 실무역량 강화교육」 현장 — 수강생 책상 옆에 실제 로봇 플랫폼을 두고 주말 교육이 진행되고 있습니다.',
+        captionEn:
+          'Inside the DX-SPARK 2040 Physical AI Hands-On Competency Training — real robot platforms stand beside the classroom desks during the weekend session.',
+      },
+      {
+        src: '/images/updates/dx-spark-2040-20261220-2.jpg',
+        alt: '「피지컬 AI의 대표적인 로봇 학습 모델」 강의 화면 — ACT·Diffusion Policy·VLA 등 로봇 학습 모델을 소개하는 강사',
+        altEn:
+          'Lecture slide titled "Leading Robot Learning Models for Physical AI" — the instructor presenting robot learning models such as ACT, Diffusion Policy and VLA',
+        caption:
+          '「피지컬 AI의 대표적인 로봇 학습 모델」 이론 강의 — ACT·Diffusion Policy·VLA 등 로봇 학습 모델의 흐름을 짚어봅니다.',
+        captionEn:
+          'Theory lecture on leading robot learning models for Physical AI — covering ACT, Diffusion Policy and VLA, among others.',
+      },
+      {
+        src: '/images/updates/dx-spark-2040-20261220-3.jpg',
+        alt: '교육장 전경 — 화면 앞에서 설명하는 강사와 해봇(HAEBOT) 로봇을 옆에 두고 수업에 집중하는 수강생들',
+        altEn:
+          'View of the classroom — the instructor presenting at the screen while trainees follow the lesson with HAEBOT robots beside them',
+        caption:
+          '실습 로봇을 교실에 두고 이어가는 현장 교육 — 이론과 실습을 한 공간에서 진행합니다.',
+        captionEn:
+          'Classroom training with the practice robots in the room — theory and hands-on practice in one space.',
+      },
+    ],
+  },
+  {
     slug: 'dx-spark-2040-physical-ai-education-2026-12-18',
     date: '2026-12-18',
     tag: '교육',
