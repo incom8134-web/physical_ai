@@ -6,7 +6,7 @@ import { JSDOM, VirtualConsole } from 'jsdom';
 
 const dist = path.resolve(process.env.TEST_DIST || 'dist');
 const html = readFileSync(path.join(dist, 'index.html'), 'utf8');
-const script = html.match(/<script[^>]*src="([^"]+)"/)[1];
+const script = html.match(/<script type="module"[^>]*src="([^"]+)"/)[1];
 const bundle = readFileSync(path.join(dist, script.replace(/^\//, '')), 'utf8');
 const snapshots = {};
 const pause = () => new Promise((resolve) => setTimeout(resolve, 40));
