@@ -30,6 +30,58 @@ export type UpdateEntry = {
 
 export const updates: UpdateEntry[] = [
   {
+    slug: 'christmas-rnd-challenge-2026-12-24',
+    date: '2026-12-24',
+    tag: '연구개발',
+    tagEn: 'R&D',
+    title: '크리스마스에도 멈추지 않는 우리의 도전',
+    titleEn: 'A Challenge That Does Not Stop Even at Christmas',
+    body: [
+      '🎄 크리스마스에도 멈추지 않는 우리의 도전',
+      '모두가 설렘을 즐기는 밤, 지니에듀테크 연구실에는 여전히 불이 켜져 있습니다.',
+      '모니터의 실시간 제어 화면 옆으로 해봇 시제품이 조용히 서 있네요.',
+      '에이전트 AI에서 피지컬 AI까지.',
+      '실패하고 오류에 부딪혀 처음부터 다시 시작할 때도 많지만,',
+      '실패는 멈출 이유가 아니라 한 발 더 나아가기 위한 과정입니다.',
+      '2027년, AI가 현실에서 움직이는 미래.',
+      '기다리는 기업이 아니라 직접 만들어가는 기업이 되겠습니다.',
+      '기술을 넘어 교육으로, 교육을 넘어 새로운 산업으로.',
+      '함께해 주는 연구진과 임직원 여러분께 감사합니다.',
+      'Merry Christmas & Happy New Year 2027!',
+      'MH정신 이성웅 010-4588-2794',
+      '아무것도하지않으면아무일도일어나지않는다',
+      '#피지컬AI #에이전트AI #해봇 #지니에듀테크 #연구개발 #크리스마스',
+    ],
+    bodyEn: [
+      '🎄 A challenge that does not stop even at Christmas',
+      'On a night when everyone is enjoying the excitement, the lights are still on in the Jini EduTech lab.',
+      'Beside the real-time control screen on the monitor, the HAEBOT prototype stands quietly.',
+      'From agent AI to physical AI.',
+      'We fail, hit errors and start over from the beginning more times than we can count,',
+      'but failure is not a reason to stop — it is a step toward moving one step further.',
+      '2027: a future where AI moves in the real world.',
+      'We will not be a company that waits for it — we will build it ourselves.',
+      'Beyond technology to education, beyond education to a new industry.',
+      'Thank you to the researchers and team members who walk with us.',
+      'Merry Christmas & Happy New Year 2027!',
+      'MH Spirit, Lee Seong-ung +82 10-4588-2794',
+      'If you do nothing, nothing happens.',
+      '#PhysicalAI #AgentAI #HAEBOT #JiniEduTech #R&D #Christmas',
+    ],
+    images: [
+      {
+        src: '/images/updates/christmas-rnd-20261224-1.jpg',
+        alt: 'DX-SPARK 2040 피지컬 AI 실무역량 강화교육 현장 — 수강생들 책상 사이로 양팔 이동 로봇 해봇(HAEBOT) 시제품이 서 있고 뒤쪽 벽면에 「DX-SPARK 2040 피지컬 AI 실무역량 강화교육」 현수막이 걸려 있다',
+        altEn:
+          'The DX-SPARK 2040 Physical AI Hands-On Competency Training — HAEBOT dual-arm mobile robot prototypes stand among the desks with the training banner on the back wall',
+        caption:
+          '「DX-SPARK 2040 피지컬 AI 실무역량 강화교육」 현장 — 직접 만든 해봇(HAEBOT) 시제품과 함께 진행하는 피지컬 AI 실무 교육.',
+        captionEn:
+          'Inside the DX-SPARK 2040 Physical AI Hands-On Competency Training — hands-on Physical AI training with our own HAEBOT prototypes.',
+      },
+    ],
+  },
+  {
     slug: 'jinie-jarvis-ai-agent-pickle-2026-12-23',
     date: '2026-12-23',
     tag: '신사업',
