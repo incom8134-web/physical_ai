@@ -30,6 +30,62 @@ export type UpdateEntry = {
 
 export const updates: UpdateEntry[] = [
   {
+    slug: 'jinie-jarvis-demo-2026-12-29',
+    date: '2026-12-29',
+    tag: '신사업',
+    tagEn: 'New Business',
+    title: '정말 필요해서 직접 만든 지니 자비스',
+    titleEn: 'We Built JINIE JARVIS Because We Truly Needed It',
+    body: [
+      '작은 회사일수록 일은 많은데, 정작 제일 아까운 시간은 엉뚱한 데서 샙니다.',
+      '“저번에 승인난 사업계획서 어디 있지?”',
+      '“그 기안서랑 설계도면 최종본이 이거 맞나?”',
+      '“오늘 한 일 정리해서 업무일지 써야 하는데…”',
+      '정말 필요해서, 우리 회사 일에 딱 맞는 사내 비서 ‘지니 자비스’를 직접 만들어 써 보고 있습니다.',
+      '영상처럼 복잡한 걸 시키려는 게 아닙니다.',
+      '이전 승인난 사업계획서, 기안서, 설계도면 같은 문서를 물어보면 바로 찾아 주고,',
+      '퇴근 전 짧게 적은 메모 한 줄이 업무일지 초안이 되어 결재자에게 넘어갑니다.',
+      '그래도 마지막 확인과 결정은 결국 사람이 합니다.',
+      'AI가 대단해서가 아니라, 대표님과 직원들이 진짜 자기 일에 시간을 쓰게 해 주는 도구가 필요했기 때문입니다.',
+      '회사마다 찾는 서류도, 결재 흐름도 다 다릅니다.',
+      '각자 회사에 꼭 맞는 ‘우리 회사만의 자비스’—요즘은 이런 걸 같이 고민하고 만들어 보고 있습니다.',
+      '이제 대표님들도 하나 장만하세요 ㅋ',
+      '아무것도 하지 않으면 아무 일도 일어나지 않는다.',
+      'MH정신, 이성웅 010-4588-2794',
+      '#중소기업AI #사내비서 #업무자동화 #지니자비스 #지니에듀테크',
+    ],
+    bodyEn: [
+      'At a small company there is plenty of work, but the time that hurts most to lose leaks away in the wrong places.',
+      '“Where is the business plan that got approved last time?”',
+      '“Is this the final version of that memo and the drawings?”',
+      "“I still have to write today's work log…”",
+      "Because we truly needed it, we are building and trying out an in-house assistant that fits our company's work exactly — JINIE JARVIS.",
+      'We are not asking it to do anything complicated like in the video.',
+      'Ask it for an approved business plan, memo or drawing and it finds it right away,',
+      'and a short memo jotted down before leaving becomes a draft work log passed to the approver.',
+      'Still, the final check and decision remain with people.',
+      'Not because AI is amazing, but because the CEO and the staff needed a tool that lets them spend their time on their real work.',
+      'Every company keeps different documents and has different approval flows.',
+      'A JARVIS that fits each company exactly — these days we are thinking this through and building it together.',
+      "Now it's your turn, CEOs — go get one lol",
+      'If you do nothing, nothing happens.',
+      'MH Spirit, Lee Seong-ung +82 10-4588-2794',
+      '#SMEAI #InHouseAssistant #WorkAutomation #JINIEJARVIS #JiniEduTech',
+    ],
+    images: [
+      {
+        src: '/images/updates/jinie-jarvis-demo-20261229-1.jpg',
+        alt: '지니 자비스(JINIE JARVIS) 시연 화면 — 승인된 문서를 찾아 주고, 업무일지 초안과 결재자 안내로 이어지는 사내 비서의 예시 화면',
+        altEn:
+          'JINIE JARVIS demo screen — an in-house assistant that finds approved documents and leads on to a draft work log and the approver (sample data screen)',
+        caption:
+          '지니 자비스(JINIE JARVIS) — 문서 찾기부터 결재까지, 한곳에서. 화면은 예시 데이터입니다.',
+        captionEn:
+          'JINIE JARVIS — from finding documents to approval, all in one place. The screen shows sample data.',
+      },
+    ],
+  },
+  {
     slug: 'christmas-rnd-challenge-2026-12-24',
     date: '2026-12-24',
     tag: '연구개발',
