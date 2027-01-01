@@ -30,6 +30,50 @@ export type UpdateEntry = {
 
 export const updates: UpdateEntry[] = [
   {
+    slug: 'pipa-newyear-2027-01-01',
+    date: '2027-01-01',
+    tag: '협회 활동',
+    tagEn: 'Association',
+    title: '2027년 새해 인사드립니다 — (사)부산정보기술협회',
+    titleEn: '2027 New Year Greetings from the Pusan IT Partners Association (PIPA)',
+    body: [
+      '존경하는 협회 회원사 여러분께, 그리고 부산 IT산업을 함께 만들어 가시는 모든 분들께 2027년 새해 인사드립니다.',
+      '지난 한 해 동안 (사)부산정보기술협회와 함께 부산 정보기술산업의 발전을 위해 보내주신 관심과 성원에 깊이 감사드립니다.',
+      '새해에도 협회와 회원사가 더욱 긴밀히 협력하며,',
+      '- 회원사 상생협력 강화',
+      '- IT산업 경쟁력 제고',
+      '- 부산지역 산업 발전 기여',
+      '를 함께 이루어 나가겠습니다.',
+      '회원사 여러분의 사업이 더욱 번창하고, 소망하시는 모든 일들이 풍성한 결실로 이어지기를 기원합니다.',
+      '2027년 새해, 가정에 건강과 행복이 가득하시길 바랍니다. 새해 복 많이 받으세요!',
+      '(사)부산정보기술협회 회장 이성웅',
+      '#부산정보기술협회 #PIPA #2027년새해 #새해인사 #부산IT',
+    ],
+    bodyEn: [
+      "To the respected member company representatives of the association, and to everyone building Busan's IT industry together, I send you 2027 New Year greetings.",
+      "I deeply appreciate the interest and support you have given throughout the past year for the development of Busan's information technology industry together with the Pusan IT Partners Association (PIPA).",
+      'In the new year, the association and its member companies will work even more closely together,',
+      '- Strengthening win-win cooperation among member companies',
+      '- Enhancing the competitiveness of the IT industry',
+      "- Contributing to the development of Busan's regional industry",
+      'and we will achieve these together.',
+      'I hope your businesses will flourish even further and that everything you wish for will lead to an abundant harvest.',
+      'In the new year of 2027, I wish you health and happiness at home. Happy New Year!',
+      'Lee Seong-ung, Chairman of the Pusan IT Partners Association (PIPA)',
+      '#PIPA #BusanITPartnersAssociation #NewYear2027 #NewYearGreetings #BusanIT',
+    ],
+    images: [
+      {
+        src: '/images/updates/pipa-newyear-20270101-1.jpg',
+        alt: '(사)부산정보기술협회(PIPA) 2027년 새해 인사 카드 — 부산 앞바다의 일출과 광안대교를 배경으로 회원사 여러분께 새해 인사를 전하는 이미지',
+        altEn:
+          'PIPA 2027 New Year greeting card — a New Year message to member companies over a sunrise on Busan Bay and Gwangan Bridge',
+        caption: '(사)부산정보기술협회 2027년 새해 인사 카드.',
+        captionEn: 'The PIPA 2027 New Year greeting card.',
+      },
+    ],
+  },
+  {
     slug: 'uzbekistan-newyear-2027-01-01',
     date: '2027-01-01',
     tag: '신사업',
